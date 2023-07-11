@@ -1,0 +1,1 @@
+update the 6dof example by adding noise to the seeker and filter it with kalman 
