@@ -3,7 +3,14 @@ Welcome to the C4dynamics wiki!
 
 # Objects
 * For the two main objects of the framework - datapoint class and the rigidbody class - complete the definitions of the variables by adding setters and getters. 
+# API's 
+...
+# Full Integration
+C4dynamics shall integrate the last up to date version of the following modules:
+## object detection: YOLO
+
 # Systems 
+*  
 * Add IMU sensor model.
 * Seekers: distinguish between optical and electromagnetic seekers (radar). (the distinction should be in terms of the resolution parameter; radar: high range accuracy, optics: high angular accuracy. See also the errors model). 
 * Add GPS model. 
