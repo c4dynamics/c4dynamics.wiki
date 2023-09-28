@@ -2,7 +2,7 @@
 C4dynamics provides two basic entities for developing and analyzing algorithms:
 * datapoint
 * rigidbody  
-Collection of these entities are stored in a bodybank object
+Collection of these entities are stored in a **bodybank** object
 
 # Internal Systems and Algorithms
 The following systems and algorithms are implemented by C4dynamics syntax and entities and they are integral part of the environment (for syntax and documentation, refer to the doc page in each submodule):
