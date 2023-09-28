@@ -1,34 +1,29 @@
-Welcome to the C4dynamics wiki!
+# Basic Entities
+C4dynamics provides two basic entities for developing and analyzing algorithms:
+* datapoint
+* rigidbody
+Collection of these entities are stored in a bodybank object
 
+# Internal Systems and Algorithms
+The following systems and algorithms are implemented by C4dynamics syntax and entities and they are integral part of the environment (for syntax and documentation, refer to the doc page in each submodule):
+* ODE Solver (4th order Runge-Kutta) 
+* Kalman Filter
+* Extended Kalman Filter
+* Luenberger Observer 
+* Radar System 
+* Altitude Radar 
+* IMU Model
+* GPS Model 
+* Line Of Sight Seeker 
 
-# Objects
-* For the two main objects of the framework - datapoint class and the rigidbody class - complete the definitions of the variables by adding setters and getters. 
-# API's 
-...
 # Full Integration
 C4dynamics shall integrate the last up to date version of the following modules:
-## object detection: YOLO
+* Arrays Manipulation: NumPy
+* Plots and Visualization: Matplotlib 
+* Computer Vision: OpenCV
+* Object Detection: YOLO
 
-# Systems 
-*  
-* Add IMU sensor model.
-* Seekers: distinguish between optical and electromagnetic seekers (radar). (the distinction should be in terms of the resolution parameter; radar: high range accuracy, optics: high angular accuracy. See also the errors model). 
-* Add GPS model. 
-* Add laser and lidar models. 
-# Algorithms 
-* Currently only filters are implemented. There should also be inherent support of: 
-** FFT
-** Pursuit, guidance, dynamic programming
-** Polynomial and Curve Fitting
-** Controllers 
-# Neural Networks 
-* The framework provides the user with objects for developing algorithms for physical systems. Neural networks should have 2 primary purposes in that regard:
-** Approximate data samples of an unknown model.
-** Provide the option of classifying images as external support and decision-making of the physical system. (Needs more clarification). 
-# Features
-* Code Optimization (run time)
-* Improve plotting options.
-* Improve save array options. 
-# 6DOF Simulation 
-* Implement Runge-Kutta integration.
-* Implement angular dynamics equation. 
+# API's 
+The following modules aren't downloaded by default with C4dynamics, but given they are on the same machine, they can be called with a dedicated API:
+* TensorFlow
+
