@@ -15,6 +15,9 @@
 
 * change the inertial frame in z to pos upward - probably it's just the dof6 example 
 
+* datapoints array: (this one raised while working on the multiple tracking)
+and it's obvious that one of the inherent c4dynamics capabilities should be to process multiple data points.
+therefore the infrastructure of c4d should support an array of datapoints/rigidbodies just like a single instance.
 
 
 
